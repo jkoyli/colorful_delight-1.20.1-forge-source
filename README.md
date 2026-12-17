@@ -2,7 +2,8 @@
 
 《色彩乐事》是《我的世界》1.20.1 的 **农夫乐事（Farmer's Delight）** 附属模组。
 
-- 作者：**北极星的祝福**
+- 作者：**北极星的祝福**（[NorthStarBlessing](https://github.com/NorthStarBlessing)）
+- 原项目仓库：[NorthStarBlessing/colorful_delight](https://github.com/NorthStarBlessing/colorful_delight)
 - 加载器：Forge 47.4.10（Minecraft 1.20.1）
 - 前置模组：农夫乐事（Farmer's Delight）1.20.1-1.2.4
 
