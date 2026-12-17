@@ -1,0 +1,40 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+runs
+run-data
+repo
+
+# os
+.DS_Store
+Thumbs.db
+
+# local build artifacts / mirrors (not distributed with the repository)
+dist/
+libs/
+.oss-basemod-repo/
+base-mod-libs/
+base-mod-compile-libs/
+base-mod-nested-mods/
+
+# DataGen cache
+src/generated/resources/.cache/
