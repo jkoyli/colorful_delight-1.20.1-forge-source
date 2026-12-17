@@ -97,4 +97,4 @@ docs/                    开发文档
 
 ## 许可
 
-本项目代码与资源的版权归作者（北极星的祝福）所有，保留所有权利。随模板提供的文件适用 `TEMPLATE_LICENSE.txt` 中的 MIT 许可。
+本项目采用 [MIT License](LICENSE) 开源，版权归作者（北极星的祝福）所有。随模板提供的文件适用 `TEMPLATE_LICENSE.txt` 中的 MIT 许可。
